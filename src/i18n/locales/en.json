@@ -1,0 +1,316 @@
+{
+  "brand": {
+    "name": "Batlah",
+    "wordmark": "بتلة",
+    "signature": "BATLAH FLOWER STUDIO"
+  },
+  "meta": {
+    "title": "Batlah | Flowers for the moments that matter",
+    "description": "Discover seasonal bouquets, compose a personal arrangement and order flowers for delivery in Saudi Arabia through WhatsApp."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "menu": "Open menu",
+    "language": "Language",
+    "ar": "AR",
+    "en": "EN",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "cart": "Shopping bag",
+    "cartCount": "Shopping bag, {{count}} items",
+    "viewAll": "Shop all bouquets",
+    "nav": "Main navigation",
+    "openImage": "Enlarge photo",
+    "back": "Back to bouquets",
+    "currency": "SAR",
+    "optional": "Optional",
+    "stars": "5 out of 5 stars",
+    "languageNames": {
+      "ar": "AR · العربية",
+      "en": "EN · English"
+    },
+    "playOccasions": "Play occasion strip",
+    "pauseOccasions": "Pause occasion strip"
+  },
+  "nav": {
+    "home": "Home",
+    "occasions": "Occasions",
+    "bouquets": "Bouquets",
+    "studio": "Our studio",
+    "gallery": "Gallery",
+    "faq": "Questions",
+    "contact": "Contact",
+    "custom": "Build a bouquet"
+  },
+  "header": {
+    "announcement": "Same-day flower delivery in Riyadh",
+    "order": "Order on WhatsApp"
+  },
+  "hero": {
+    "line1": "Say it",
+    "line2": "with flowers.",
+    "description": "Seasonal stems, gathered by hand in our Riyadh studio. For the people and moments that mean the most.",
+    "shop": "Explore bouquets",
+    "order": "Order on WhatsApp",
+    "delivery": "Same-day delivery",
+    "fresh": "Fresh flowers",
+    "gift": "Personal gift cards",
+    "caption": "The seasonal arrangement",
+    "feature": "The Garden Muse",
+    "alt": "Apricot garden roses, blush peonies and burgundy dahlias in a deep green vase"
+  },
+  "occasions": {
+    "title": "Flowers for every occasion",
+    "intro": "Find something that feels just like the moment.",
+    "all": "Browse bouquets",
+    "wedding": "Weddings",
+    "birthday": "Birthdays",
+    "anniversary": "Anniversaries",
+    "condolence": "Condolences",
+    "graduation": "Graduation",
+    "newborn": "New baby",
+    "corporate": "Corporate"
+  },
+  "shop": {
+    "title": "The bouquet collection",
+    "intro": "Fresh from the studio, each with a character of its own.",
+    "tags": {
+      "all": "All",
+      "roses": "Roses",
+      "tulips": "Tulips",
+      "mixed": "Mixed",
+      "boxes": "Gift boxes",
+      "plants": "Plants"
+    },
+    "filters": "Filter by flower type",
+    "new": "New",
+    "best": "Best seller",
+    "add": "Add to bag",
+    "added": "Added to your bag",
+    "order": "Order via WhatsApp",
+    "clear": "Clear occasion",
+    "active": "Occasion: {{name}}",
+    "none": "We have no ready-made bouquets for this combination.",
+    "reset": "See all bouquets"
+  },
+  "products": {
+    "garden-whisper": {
+      "name": "The Garden Muse",
+      "description": "Apricot garden roses and ivory ranunculus, tied in silk.",
+      "alt": "Apricot garden roses and ivory ranunculus, tied in silk."
+    },
+    "velvet-letter": {
+      "name": "Velvet Letter",
+      "description": "Deep red roses folded into rich burgundy paper.",
+      "alt": "Deep red roses folded into rich burgundy paper."
+    },
+    "first-light": {
+      "name": "First Light",
+      "description": "Blush tulips in a clear, fluted glass vase.",
+      "alt": "Blush tulips in a clear, fluted glass vase."
+    },
+    "keepsake-box": {
+      "name": "The Keepsake",
+      "description": "Peach roses and lilac lisianthus in a keepsake box.",
+      "alt": "Peach roses and lilac lisianthus in a keepsake box."
+    },
+    "sunlit-achievement": {
+      "name": "Golden Hour",
+      "description": "Sunflowers and ivory daisies wrapped in kraft paper.",
+      "alt": "Sunflowers and ivory daisies wrapped in kraft paper."
+    },
+    "ivory-hush": {
+      "name": "Ivory Hush",
+      "description": "White lilies and garden roses with deep green leaves.",
+      "alt": "White lilies and garden roses with deep green leaves."
+    },
+    "birthday-confetti": {
+      "name": "Birthday Blush",
+      "description": "Peach gerberas and carnations with a raspberry ribbon.",
+      "alt": "Peach gerberas and carnations with a raspberry ribbon."
+    },
+    "studio-green": {
+      "name": "A Quiet Corner",
+      "description": "A peace lily with glossy leaves in a ceramic pot.",
+      "alt": "A peace lily with glossy leaves in a ceramic pot."
+    }
+  },
+  "custom": {
+    "title": "A bouquet, your way",
+    "intro": "Pick the details you love. Our florist will take it from there.",
+    "flower": "Flower",
+    "color": "Palette",
+    "size": "Size",
+    "wrap": "Wrapping",
+    "choices": {
+      "roses": "Garden roses",
+      "tulips": "Tulips",
+      "mixed": "Seasonal mix",
+      "blush": "Soft blush",
+      "white": "Ivory",
+      "bold": "Deep berry",
+      "small": "Petite",
+      "medium": "Classic",
+      "large": "Grand",
+      "paper": "Textured paper",
+      "silk": "Silk ribbon",
+      "box": "Keepsake box"
+    },
+    "send": "Discuss my bouquet",
+    "alt": "Freshly arranged peach roses and lisianthus in a ribboned flower box"
+  },
+  "why": {
+    "title": "The Batlah touch",
+    "fresh": {
+      "title": "Seasonal stems",
+      "body": "We choose each stem for its freshness, colour and form."
+    },
+    "hand": {
+      "title": "Arranged by hand",
+      "body": "Our florists give every bouquet its own shape and rhythm."
+    },
+    "wrap": {
+      "title": "Wrapped with care",
+      "body": "Fine paper, a ribbon and room for a handwritten note."
+    },
+    "delivery": {
+      "title": "Delivered with care",
+      "body": "We coordinate the handover so your flowers arrive beautifully."
+    }
+  },
+  "steps": {
+    "title": "From our studio to their door",
+    "choose": {
+      "title": "Choose your flowers",
+      "body": "Explore the collection or create your own."
+    },
+    "send": {
+      "title": "Message us",
+      "body": "Send your selection to our WhatsApp."
+    },
+    "confirm": {
+      "title": "Confirm the details",
+      "body": "We confirm availability, timing and delivery fees."
+    },
+    "deliver": {
+      "title": "Make their day",
+      "body": "We arrange, wrap and deliver your flowers."
+    }
+  },
+  "gallery": {
+    "title": "Through the studio lens",
+    "intro": "A closer look at colour, petals and the finishing touches.",
+    "counter": "Photo {{current}} of {{total}}",
+    "alts": {
+      "workbench": "Our florist tying a ribbon around fresh garden roses",
+      "petals": "A close-up of ruffled blush peony petals",
+      "atelier": "Ceramic vases in the sunlit flower studio",
+      "velvet": "Velvet red roses wrapped in burgundy paper"
+    }
+  },
+  "reviews": {
+    "title": "Notes from our customers",
+    "sample": "Sample customer notes",
+    "entries": {
+      "one": {
+        "quote": "The bouquet looked like it had been made just for my mum. Even the little handwritten card felt special.",
+        "name": "Noura A.",
+        "city": "Riyadh"
+      },
+      "two": {
+        "quote": "They helped me choose the colours for our anniversary. The roses were beautiful, and the timing was perfect.",
+        "name": "Khalid M.",
+        "city": "Jeddah"
+      },
+      "three": {
+        "quote": "I ordered a welcome bouquet for my sister’s baby. She kept sending me photos of it all week.",
+        "name": "Reem S.",
+        "city": "Dammam"
+      }
+    }
+  },
+  "delivery": {
+    "title": "Around the Kingdom",
+    "intro": "Send us your district on WhatsApp and we’ll confirm the delivery window and fee.",
+    "areas": "Delivery areas",
+    "hours": "Studio hours",
+    "address": "Studio address",
+    "location": "Al Yasmin, Riyadh, Saudi Arabia",
+    "cities": {
+      "riyadh": "Riyadh",
+      "jeddah": "Jeddah",
+      "dammam": "Dammam"
+    },
+    "regular": "Saturday–Thursday",
+    "friday": "Friday",
+    "time": "{{start}}–{{end}}",
+    "check": "Check my area"
+  },
+  "faq": {
+    "title": "A few things you might ask",
+    "entries": {
+      "same": {
+        "q": "Can my flowers arrive today?",
+        "a": "Same-day delivery is available in selected Riyadh districts, depending on the time and flower availability. Share your address with us to confirm."
+      },
+      "card": {
+        "q": "Can I include a personal message?",
+        "a": "Of course. Add your words in the gift card field in your bag and we’ll handwrite them for the recipient."
+      },
+      "custom": {
+        "q": "Can you make a custom arrangement?",
+        "a": "Yes. Choose a flower, palette, size and wrapping in the bouquet builder. Our florist will confirm the seasonal options and price with you."
+      },
+      "pay": {
+        "q": "How do I confirm and pay for my order?",
+        "a": "Send your bag to us on WhatsApp. We’ll confirm your flowers, delivery fee and payment options before we start arranging."
+      }
+    }
+  },
+  "final": {
+    "title": "Who are you thinking of?",
+    "body": "Tell us a little about them. We’ll find the flowers.",
+    "cta": "Talk to our florist"
+  },
+  "footer": {
+    "links": "Explore",
+    "contact": "Get in touch",
+    "rights": "© {{year}} {{shop}}. All rights reserved."
+  },
+  "cart": {
+    "title": "Your flower bag",
+    "empty": "Your bag is waiting for flowers",
+    "emptyText": "Explore the collection and add the bouquets you love.",
+    "total": "Bouquet total",
+    "fees": "Delivery fees are confirmed on WhatsApp.",
+    "remove": "Remove {{name}}",
+    "increase": "Increase quantity for {{name}}",
+    "decrease": "Decrease quantity for {{name}}",
+    "details": "Delivery & gift details",
+    "name": "Customer name",
+    "date": "Delivery date",
+    "address": "Area or address",
+    "note": "Gift card message",
+    "send": "Send order on WhatsApp",
+    "quantity": "Quantity",
+    "added": "{{name}} added to your bag.",
+    "limit": "Maximum quantity reached for {{name}}.",
+    "detailsHint": "Optional"
+  },
+  "messages": {
+    "hello": "Hello Batlah! I’d like to order flowers.",
+    "area": "Hello Batlah! Could you check delivery to my area?",
+    "single": "Hello Batlah! I’d like to order {{name}}.\nQuantity: {{quantity}}\nUnit price: {{price}}\nSubtotal: {{total}}",
+    "opening": "Hello Batlah! Here’s my flower order:",
+    "item": "• {{name}} × {{quantity}} — {{linePrice}}",
+    "total": "Bouquet total: {{total}}",
+    "name": "Customer name: {{value}}",
+    "date": "Delivery date: {{value}}",
+    "address": "Delivery address: {{value}}",
+    "note": "Gift card: {{value}}",
+    "custom": "Hello Batlah! I’d love a custom bouquet.\nFlower: {{flower}}\nPalette: {{color}}\nSize: {{size}}\nWrapping: {{wrap}}\nCould you confirm availability and the price?"
+  }
+}

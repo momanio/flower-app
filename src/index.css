@@ -1,0 +1,224 @@
+@import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-500.css';
+@import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+@import '@fontsource/inter/latin-600.css';
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/latin-500-italic.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #26362a;
+  --color-moss: #354c38;
+  --color-canvas: #faf8f2;
+  --color-blush: #ebc5b9;
+  --color-champagne: #d7bd86;
+  --color-muted: #596357;
+  --color-line: #dcded2;
+  --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
+  --font-latin: 'Inter', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+}
+:root {
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  font-family: var(--font-latin);
+  font-synthesis: none;
+  --direction: 1;
+}
+:root[lang='ar'] {
+  font-family: var(--font-arabic), var(--font-latin);
+  --direction: -1;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-block-start: 86px;
+}
+body {
+  margin: 0;
+  min-inline-size: 280px;
+}
+button,
+a,
+input,
+textarea,
+select,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid #976b39;
+  outline-offset: 4px;
+}
+::selection {
+  background: #e8c5b8;
+  color: #243626;
+}
+a,
+button {
+  touch-action: manipulation;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+main {
+  display: block;
+}
+.frame {
+  width: min(100% - 2.5rem, 1360px);
+  margin-inline: auto;
+}
+@media (min-width: 768px) {
+  .frame {
+    width: min(100% - 7.5vw, 1360px);
+  }
+}
+.section {
+  padding-block: clamp(52px, 6vw, 90px);
+}
+h1,
+h2,
+h3,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+h1,
+h2 {
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(32px, 3.45vw, 52px);
+  font-weight: 500;
+  line-height: 1.35;
+}
+:lang(en) :is(h1, h2, .product-title, .quote) {
+  font-family: var(--font-display);
+}
+html[lang='en'] h2 {
+  font-size: clamp(37px, 3.9vw, 60px);
+  line-height: 1.08;
+}
+.subtext {
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-block-start: 7px;
+}
+.btn,
+.text-link,
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.66rem;
+  min-block-size: 44px;
+  cursor: pointer;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.btn {
+  min-block-size: 48px;
+  padding: 0.72rem 1.4rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  transition:
+    background 0.2s,
+    transform 0.2s,
+    color 0.2s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn-dark {
+  background: var(--color-ink);
+  color: white;
+}
+.btn-dark:hover {
+  background: #415742;
+}
+.btn-blush {
+  background: var(--color-blush);
+  color: #302d24;
+}
+.btn-blush:hover {
+  background: #f4d5c7;
+}
+.btn-outline {
+  border-color: #a8afa2;
+}
+.btn-outline:hover {
+  background: #e9ede3;
+}
+.btn-glass {
+  color: #fffdf6;
+  border-color: #959e8c;
+  background: #14271791;
+}
+.btn-glass:hover {
+  background: #344632;
+}
+.icon-btn {
+  min-inline-size: 44px;
+  border-radius: 50%;
+}
+.icon-btn:hover {
+  background: #62785b14;
+}
+.text-link {
+  gap: 0.6rem;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.arrow {
+  transform: scaleX(var(--direction));
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-end: 30px;
+}
+:where(a, button) svg {
+  flex: none;
+}
+.sr-skip {
+  position: fixed;
+  z-index: 200;
+  inset-block-start: -100px;
+  inset-inline-start: 12px;
+}
+.sr-skip:not(:focus) {
+  clip-path: inset(50%);
+}
+:where(a, button, select, input, textarea, summary) {
+  min-inline-size: 44px;
+}
+.sr-skip:focus {
+  inset-block-start: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
