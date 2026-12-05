@@ -41,4 +41,4 @@ The suite starts Vite on a temporary loopback port, checks both languages at 360
 
 ## Client handoff
 
-Batlah, the wordmark, AI-generated floral photography, product catalog, prices, reviews, contact details, social link, cities, hours and delivery promises are demo content. Replace or approve them with the client and test the configured WhatsApp number on a real phone. Once a public domain is available, use its absolute image URL for `og:image` in `index.html` for social sharing.
+Batlah, the wordmark, AI-generated floral photography, product catalog, prices, contact details, social link, cities, hours and delivery promises are demo content. Replace or approve them with the client and test the configured WhatsApp number on a real phone. Once a public domain is available, use its absolute image URL for `og:image` in `index.html` for social sharing.

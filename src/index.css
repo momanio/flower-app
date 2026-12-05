@@ -100,7 +100,7 @@ h2 {
   font-weight: 500;
   line-height: 1.35;
 }
-:lang(en) :is(h1, h2, .product-title, .quote) {
+:lang(en) :is(h1, h2, .product-title) {
   font-family: var(--font-display);
 }
 html[lang='en'] h2 {

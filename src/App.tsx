@@ -8,7 +8,6 @@ import { Bouquets } from './components/sections/Bouquets'
 import { CustomBouquet } from './components/sections/CustomBouquet'
 import { Studio } from './components/sections/Studio'
 import { Gallery } from './components/sections/Gallery'
-import { Testimonials } from './components/sections/Testimonials'
 import { Visit } from './components/sections/Visit'
 import { WhatsApp } from './components/ui/Controls'
 import { CartDrawer } from './components/cart/CartDrawer'
@@ -49,7 +48,6 @@ export default function App() {
           <CustomBouquet />
           <Studio />
           <Gallery />
-          <Testimonials />
           <Visit />
         </main>
         <Footer />

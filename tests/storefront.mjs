@@ -12,6 +12,7 @@ async function audit(page, surface) {
   await page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') })
   const issues = await page.evaluate(async () => {
     const result = await window.axe.run(document, {
+      iframes: false, // The embedded Google Maps document is hosted by Google.
       runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] },
     })
     return result.violations.map((issue) => ({
@@ -70,6 +71,10 @@ try {
   })
   browser = await chromium.launch()
   const page = await browser.newPage({ reducedMotion: 'reduce' })
+  // Keep the storefront checks independent of Google's map tiles and scripts.
+  await page.route('https://www.google.com/maps?**', (route) =>
+    route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Map</title>' }),
+  )
   const errors = []
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('console', (message) => {
@@ -184,10 +189,18 @@ try {
     await page.locator('.lightbox-bar button').last().click()
     assert.equal(await page.locator('#photo-title').textContent(), copy.gallery.alts.petals)
     await page.keyboard.press('Escape')
-    await page.locator('.review-controls button').last().click()
-    await page.waitForFunction(() =>
-      document.querySelector('.review-controls>span').textContent.startsWith('2'),
-    )
+    assert.equal(await page.locator('#gallery + #delivery').count(), 1)
+    const map = page.locator('main:has(+ footer) > .studio-map:last-child')
+    const embed = map.locator('iframe')
+    assert.equal(await embed.getAttribute('title'), copy.delivery.location)
+    const mapUrl = new URL(await embed.getAttribute('src'))
+    assert.equal(mapUrl.origin, 'https://www.google.com')
+    assert.equal(mapUrl.searchParams.get('q'), copy.delivery.location)
+    assert.equal(mapUrl.searchParams.get('hl'), lang)
+    assert.equal(mapUrl.searchParams.get('output'), 'embed')
+    const openMap = map.getByRole('link', { name: copy.delivery.openMap })
+    const mapLink = new URL(await openMap.getAttribute('href'))
+    assert.equal(mapLink.searchParams.get('query'), copy.delivery.location)
     await page.locator('#faq summary').first().click()
     assert.equal(await page.locator('#faq details').first().getAttribute('open'), '')
     await page.setViewportSize({ width: 360, height: 780 })
@@ -203,7 +216,7 @@ try {
     await page.keyboard.press('Escape')
     console.log(
       lang +
-        ': six viewport sizes, catalog, cart, messages, builder, gallery, reviews, FAQ and mobile navigation passed',
+        ': six viewport sizes, catalog, cart, messages, builder, gallery, map, FAQ and mobile navigation passed',
     )
   }
   await page.emulateMedia({ reducedMotion: 'no-preference' })

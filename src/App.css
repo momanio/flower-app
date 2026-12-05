@@ -715,61 +715,6 @@ html[lang='en'] .product-title {
 .previous svg {
   rotate: 180deg;
 }
-.reviews {
-  text-align: center;
-  background: #ece4d9;
-}
-.review-viewport {
-  overflow: hidden;
-  max-width: 760px;
-  margin-inline: auto;
-}
-.review-track {
-  display: flex;
-  touch-action: pan-y pinch-zoom;
-}
-.review-slide {
-  flex: 0 0 100%;
-  min-width: 0;
-  padding: 26px 8px 12px;
-}
-.stars {
-  display: flex;
-  justify-content: center;
-  gap: 4px;
-  color: #866536;
-  margin-block-end: 14px;
-}
-.quote {
-  font-size: clamp(21px, 2.2vw, 33px);
-  line-height: 1.65;
-}
-html[lang='en'] .quote {
-  font-size: clamp(27px, 2.9vw, 40px);
-  line-height: 1.21;
-}
-.review-slide figcaption {
-  color: #4d5a49;
-  margin-block-start: 16px;
-}
-.review-controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  margin-block: 6px;
-}
-.review-controls button {
-  border: 1px solid #aab29e;
-}
-.review-controls > span {
-  font: 500 0.77rem var(--font-latin);
-}
-.reviews small {
-  color: var(--color-muted);
-  font-size: 11px;
-}
-
 /* Visiting and contacting the florist */
 .delivery {
   display: grid;
@@ -856,6 +801,16 @@ summary::-webkit-details-marker {
 .final-inner p {
   color: #e5e8d9;
   margin-block-start: 9px;
+}
+.studio-map {
+  padding-block-start: clamp(52px, 6vw, 90px);
+}
+.studio-map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 35vw, 420px);
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
 }
 .footer {
   padding-block: 48px 25px;
