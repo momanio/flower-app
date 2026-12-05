@@ -16,9 +16,6 @@ export interface Category {
   id: OccasionId
   cover: ProductId
 }
-export interface Testimonial {
-  id: keyof typeof en.reviews.entries
-}
 export interface FAQItem {
   id: keyof typeof en.faq.entries
 }

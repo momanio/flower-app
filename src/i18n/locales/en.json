@@ -27,7 +27,6 @@
     "back": "Back to bouquets",
     "currency": "SAR",
     "optional": "Optional",
-    "stars": "5 out of 5 stars",
     "languageNames": {
       "ar": "AR · العربية",
       "en": "EN · English"
@@ -211,33 +210,13 @@
       "velvet": "Velvet red roses wrapped in burgundy paper"
     }
   },
-  "reviews": {
-    "title": "Notes from our customers",
-    "sample": "Sample customer notes",
-    "entries": {
-      "one": {
-        "quote": "The bouquet looked like it had been made just for my mum. Even the little handwritten card felt special.",
-        "name": "Noura A.",
-        "city": "Riyadh"
-      },
-      "two": {
-        "quote": "They helped me choose the colours for our anniversary. The roses were beautiful, and the timing was perfect.",
-        "name": "Khalid M.",
-        "city": "Jeddah"
-      },
-      "three": {
-        "quote": "I ordered a welcome bouquet for my sister’s baby. She kept sending me photos of it all week.",
-        "name": "Reem S.",
-        "city": "Dammam"
-      }
-    }
-  },
   "delivery": {
     "title": "Around the Kingdom",
     "intro": "Send us your district on WhatsApp and we’ll confirm the delivery window and fee.",
     "areas": "Delivery areas",
     "hours": "Studio hours",
     "address": "Studio address",
+    "openMap": "Open in Google Maps",
     "location": "Al Yasmin, Riyadh, Saudi Arabia",
     "cities": {
       "riyadh": "Riyadh",

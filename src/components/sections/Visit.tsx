@@ -1,11 +1,13 @@
-import { Clock3, MapPin, Plus } from 'lucide-react'
+import { Clock3, ExternalLink, MapPin, Plus } from 'lucide-react'
 import { useLanguage } from '../../hooks/useLanguage'
 import { site } from '../../config/site'
 import { faq } from '../../data/faq'
 import { WhatsApp } from '../ui/Controls'
 
 export function Visit() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
+  const address = t(site.addressKey)
+  const mapQuery = encodeURIComponent(address)
   return (
     <>
       <section id="delivery" className="section frame delivery" aria-labelledby="delivery-title">
@@ -64,6 +66,30 @@ export function Visit() {
           </div>
           <WhatsApp className="btn-blush">{t('final.cta')}</WhatsApp>
         </div>
+      </section>
+      <section className="frame studio-map" aria-labelledby="map-title">
+        <div className="section-head">
+          <div>
+            <h2 id="map-title">{t('delivery.address')}</h2>
+            <p className="subtext">{address}</p>
+          </div>
+          <a
+            className="text-link"
+            href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {t('delivery.openMap')}
+            <ExternalLink size={16} aria-hidden="true" />
+          </a>
+        </div>
+        <iframe
+          title={address}
+          src={`https://www.google.com/maps?q=${mapQuery}&hl=${language}&z=14&output=embed`}
+          loading="lazy"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
       </section>
     </>
   )
